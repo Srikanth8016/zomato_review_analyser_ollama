@@ -1,8 +1,10 @@
 venv/
 __pycache__/
 *.pyc
+*.pyo
 .env
 *.env
 .streamlit/secrets.toml
+history.json
 *.json
 !sample_reviews.txt
